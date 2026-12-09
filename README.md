@@ -15,4 +15,4 @@ El 25 de diciembre siempre cae el mismo día del calendario, así que se puede g
 ## Qué fecha debe usar tu página de resultados
 Usa la fecha de Santo Domingo al comparar el calendario. Si el servidor trabaja en UTC, a las 02:00 UTC ya empezó un nuevo día para el servidor, pero en Santo Domingo todavía son las 10:00 p. m. del día anterior. Elegir la fecha local evita que el aviso aparezca antes de tiempo.
 ## Dónde confirmar los cambios por feriado
-Antes de publicar un aviso de suspensión, busca el comunicado de la Lotería Nacional para el sorteo y la fecha exactos. Si tu página también muestra resultados de otras bancas, puedes consultar los horarios festivos como referencia y confirmar cada horario con su operador
+Antes de publicar un aviso de suspensión, busca el comunicado de la Lotería Nacional para el sorteo y la fecha exactos. Si tu página también muestra resultados de otras bancas, puedes consultar los horarios festivos como referencia y confirmar cada horario con su operador.
